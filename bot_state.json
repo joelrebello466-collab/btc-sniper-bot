@@ -1,0 +1,21 @@
+{
+  "capital": 104.04,
+  "day": "2026-12-22",
+  "day_start_capital": 100.0,
+  "paused": false,
+  "quiet_skips": false,
+  "consecutive_losses": 0,
+  "last_update_id": 88311228,
+  "last_evaluated_epoch": 1797976800,
+  "last_report_day": "2026-12-14",
+  "active_call": null,
+  "stats": {
+    "scanned": 12,
+    "calls": 2,
+    "skipped": 9,
+    "wins": 2,
+    "losses": 0,
+    "pnl_usd": 4.04,
+    "history": []
+  }
+}

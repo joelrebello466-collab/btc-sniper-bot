@@ -1,0 +1,5 @@
+*.log
+*.bak
+chat_id.txt
+.webhook_secret
+__pycache__/
