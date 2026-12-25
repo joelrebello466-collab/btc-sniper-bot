@@ -1,21 +1,21 @@
 {
-  "capital": 106.04,
+  "capital": 108.12,
   "day": "2026-12-25",
   "day_start_capital": 106.04,
   "paused": false,
   "quiet_skips": false,
   "consecutive_losses": 0,
   "last_update_id": 88311229,
-  "last_evaluated_epoch": 1798162200,
+  "last_evaluated_epoch": 1798191900,
   "last_report_day": "2026-12-24",
   "active_call": null,
   "stats": {
-    "scanned": 7,
-    "calls": 0,
-    "skipped": 7,
-    "wins": 0,
-    "losses": 0,
-    "pnl_usd": 0.0,
+    "scanned": 28,
+    "calls": 3,
+    "skipped": 25,
+    "wins": 2,
+    "losses": 1,
+    "pnl_usd": 2.08,
     "history": []
   }
 }
